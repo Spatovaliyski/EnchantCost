@@ -1,0 +1,160 @@
+23804|Enchant Weapon - Mighty Intellect 
+20034|Enchant Weapon - Crusader 
+20032|Enchant Weapon - Lifestealing 
+22749|Enchant Weapon - Spell Power 
+22750|Enchant Weapon - Healing Power 
+23803|Enchant Weapon - Mighty Spirit 
+20031|Enchant Weapon - Superior Striking 
+20033|Enchant Weapon - Unholy Weapon 
+23799|Enchant Weapon - Strength 
+23800|Enchant Weapon - Agility 
+20029|Enchant Weapon - Icy Chill 
+13898|Enchant Weapon - Fiery Weapon 
+13943|Enchant Weapon - Greater Striking 
+13915|Enchant Weapon - Demonslaying 
+13693|Enchant Weapon - Striking 
+21931|Enchant Weapon - Winter 
+13653|Enchant Weapon - Lesser Beastslayer 
+13655|Enchant Weapon - Lesser Elemental Slayer 
+13503|Enchant Weapon - Lesser Striking 
+7788|Enchant Weapon - Minor Striking 
+7786|Enchant Weapon - Minor Beastslayer 
+20035|Enchant 2H Weapon - Major Spirit 
+20036|Enchant 2H Weapon - Major Intellect 
+20030|Enchant 2H Weapon - Superior Impact 
+27837|Enchant 2H Weapon - Agility 
+13937|Enchant 2H Weapon - Greater Impact 
+13695|Enchant 2H Weapon - Impact 
+13529|Enchant 2H Weapon - Lesser Impact 
+13380|Enchant 2H Weapon - Lesser Spirit 
+7745|Enchant 2H Weapon - Minor Impact 
+7793|Enchant 2H Weapon - Lesser Intellect 
+25086|Enchant Cloak - Dodge 
+25081|Enchant Cloak - Greater Fire Resistance 
+25082|Enchant Cloak - Greater Nature Resistance 
+25084|Enchant Cloak - Subtlety 
+25083|Enchant Cloak - Stealth 
+20015|Enchant Cloak - Superior Defense 
+20014|Enchant Cloak - Greater Resistance 
+13882|Enchant Cloak - Lesser Agility 
+13794|Enchant Cloak - Resistance 
+13746|Enchant Cloak - Greater Defense 
+13657|Enchant Cloak - Fire Resistance 
+13635|Enchant Cloak - Defense 
+13522|Enchant Cloak - Lesser Shadow Resistance 
+7861|Enchant Cloak - Lesser Fire Resistance 
+13421|Enchant Cloak - Lesser Protection 
+13419|Enchant Cloak - Minor Agility 
+7771|Enchant Cloak - Minor Protection 
+7454|Enchant Cloak - Minor Resistance 
+20025|Enchant Chest - Greater Stats 
+20028|Enchant Chest - Major Mana 
+20026|Enchant Chest - Major Health 
+13941|Enchant Chest - Stats 
+13917|Enchant Chest - Superior Mana 
+13858|Enchant Chest - Superior Health 
+13700|Enchant Chest - Lesser Stats 
+13663|Enchant Chest - Greater Mana 
+13640|Enchant Chest - Greater Health 
+13626|Enchant Chest - Minor Stats 
+13607|Enchant Chest - Mana 
+13538|Enchant Chest - Lesser Absorption 
+7857|Enchant Chest - Health 
+7776|Enchant Chest - Lesser Mana 
+7748|Enchant Chest - Lesser Health 
+7426|Enchant Chest - Minor Absorption 
+7443|Enchant Chest - Minor Mana 
+7420|Enchant Chest - Minor Health 
+20023|Enchant Boots - Greater Agility 
+20024|Enchant Boots - Spirit 
+20020|Enchant Boots - Greater Stamina 
+13935|Enchant Boots - Agility 
+13890|Enchant Boots - Minor Speed 
+13836|Enchant Boots - Stamina 
+13687|Enchant Boots - Lesser Spirit 
+13644|Enchant Boots - Lesser Stamina 
+13637|Enchant Boots - Lesser Agility 
+7867|Enchant Boots - Minor Agility 
+7863|Enchant Boots - Minor Stamina 
+25080|Enchant Gloves - Superior Agility 
+25073|Enchant Gloves - Shadow Power 
+25074|Enchant Gloves - Frost Power 
+25072|Enchant Gloves - Threat 
+25079|Enchant Gloves - Healing Power 
+25078|Enchant Gloves - Fire Power 
+20013|Enchant Gloves - Greater Strength 
+20012|Enchant Gloves - Greater Agility 
+13948|Enchant Gloves - Minor Haste 
+13947|Enchant Gloves - Riding Skill 
+13868|Enchant Gloves - Advanced Herbalism 
+13887|Enchant Gloves - Strength 
+13841|Enchant Gloves - Advanced Mining 
+13815|Enchant Gloves - Agility 
+13698|Enchant Gloves - Skinning 
+13617|Enchant Gloves - Herbalism 
+13620|Enchant Gloves - Fishing 
+13612|Enchant Gloves - Mining 
+20016|Enchant Shield - Superior Spirit 
+20017|Enchant Shield - Greater Stamina 
+13933|Enchant Shield - Frost Resistance 
+13905|Enchant Shield - Greater Spirit 
+13817|Enchant Shield - Stamina 
+13689|Enchant Shield - Lesser Block 
+13659|Enchant Shield - Spirit 
+13631|Enchant Shield - Lesser Stamina 
+13485|Enchant Shield - Lesser Spirit 
+13464|Enchant Shield - Lesser Protection 
+13378|Enchant Shield - Minor Stamina 
+23802|Enchant Bracer - Healing Power 
+20011|Enchant Bracer - Superior Stamina 
+20010|Enchant Bracer - Superior Strength 
+23801|Enchant Bracer - Mana Regeneration 
+20009|Enchant Bracer - Superior Spirit 
+20008|Enchant Bracer - Greater Intellect 
+13945|Enchant Bracer - Greater Stamina 
+13939|Enchant Bracer - Greater Strength 
+13931|Enchant Bracer - Deflection 
+13846|Enchant Bracer - Greater Spirit 
+13822|Enchant Bracer - Intellect 
+13661|Enchant Bracer - Strength 
+13648|Enchant Bracer - Stamina 
+13646|Enchant Bracer - Lesser Deflection 
+13642|Enchant Bracer - Spirit 
+13622|Enchant Bracer - Lesser Intellect 
+13536|Enchant Bracer - Lesser Strength 
+13501|Enchant Bracer - Lesser Stamina 
+7859|Enchant Bracer - Lesser Spirit 
+7779|Enchant Bracer - Minor Agility 
+7782|Enchant Bracer - Minor Strength 
+7766|Enchant Bracer - Minor Spirit 
+7457|Enchant Bracer - Minor Stamina 
+7428|Enchant Bracer - Minor Deflect 
+7418|Enchant Bracer - Minor Health 
+1248458|Enchant Bracer - Minor Intellect
+1248459|Enchant Bracer - Minor Healing Power
+1248460|Enchant Bracer - Lesser Agility
+1248497|Enchant Bracer - Agility
+1248498|Enchant Bracer - Lesser Healing Power
+1248500|Enchant Bracer - Greater Agility
+1248510|Enchant 2H Weapon - Lesser Agility
+1248511|Enchant 2H Weapon - Lesser Strength
+1248528|Enchant Gloves - Advanced Skinning
+1248599|Enchant Bracer - Superior Agility
+1248607|Enchant 2H Weapon - Mighty Spell Power
+1248636|Enchant 2H Weapon - Mighty Healing Power
+1248640|Enchant Gloves - Superior Strength
+1248645|Enchant Gloves - Natural Power
+1248661|Enchant Bracer - Superior Intellect
+1248665|Enchant Bracer - Superior Deflection
+1248668|Enchant 2H Weapon - Strength
+1248757|Enchant Weapon - Insight
+1248760|Enchant Weapon - Recovery
+1248805|Enchant Weapon - Revelation
+1249019|Enchant Necklace - Strength
+1249057|Enchant Necklace - Spell Power
+1249058|Enchant Necklace - Healing Power
+1249059|Enchant Necklace - Agility
+1249060|Enchant Necklace - Deflection
+1249071|Enchant Chest - Absorption
+1294054|Enchant Gloves - Lotus Claw
+1328948|Enchant Boots - Speed

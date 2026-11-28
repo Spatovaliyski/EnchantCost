@@ -1,0 +1,16 @@
+## Interface: 16001
+## Title: EnchantCost
+## Notes: Adds an Enchants tab to the Auction House: pick an enchant, see the material cost and buy exactly what you need.
+## Author: Martin
+## Version: 1.0.0
+## IconTexture: Interface\Icons\Trade_Engraving
+## SavedVariables: EnchantCostDB
+## OptionalDeps: Auctionator
+
+Core.lua
+Data\Enchants.lua
+Scanner.lua
+Purchase.lua
+UI\Tab.lua
+UI\List.lua
+UI\Detail.lua
