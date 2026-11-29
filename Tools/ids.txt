@@ -158,3 +158,13 @@
 1249071|Enchant Chest - Absorption
 1294054|Enchant Gloves - Lotus Claw
 1328948|Enchant Boots - Speed
+1213622|Enchant Gloves - Holy Power
+1213626|Enchant Gloves - Arcane Power
+1219577|Enchant Off-Hand - Superior Intellect
+1219578|Enchant Off-Hand - Excellent Spirit
+1219579|Enchant Off-Hand - Wisdom
+1219580|Enchant 2H Weapon - Spellblasting
+1219581|Enchant Shield - Excellent Stamina
+1220623|Enchant Shield - Critical Strike
+1220624|Enchant Bracer - Greater Spellpower
+1219587|Enchant Cloak - Agility
