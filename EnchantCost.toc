@@ -2,7 +2,7 @@
 ## Title: EnchantCost
 ## Notes: Adds an Enchants tab to the Auction House: pick an enchant, see the material cost and buy exactly what you need.
 ## Author: Martin
-## Version: 1.0.0
+## Version: 1.0.1
 ## IconTexture: Interface\Icons\Trade_Engraving
 ## SavedVariables: EnchantCostDB
 ## OptionalDeps: Auctionator
