@@ -130,7 +130,7 @@ function ns.CreateTab()
         end
         PanelTemplates_SelectTab(tab)
       end
-      if self.SetTitle then self:SetTitle("Enchants") end
+      if self.SetTitle then self:SetTitle(ns.TITLE) end
       ns.panel:Show()
     else
       if not self.tabsForDisplayMode then PanelTemplates_DeselectTab(tab) end

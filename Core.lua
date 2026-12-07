@@ -1,6 +1,11 @@
 local addonName, ns = ...
 EnchantCost = ns
 
+local GetAddOnMetadataFn = (C_AddOns and C_AddOns.GetAddOnMetadata) or GetAddOnMetadata
+ns.VERSION = GetAddOnMetadataFn and GetAddOnMetadataFn(addonName, "Version")
+-- Shown as the Auction House title while our tab is open.
+ns.TITLE = ns.VERSION and ("EnchantCost v" .. ns.VERSION) or "EnchantCost"
+
 -- Unique table used as our AuctionHouseFrame display mode. Passing it to
 -- AuctionHouseFrame:SetDisplayMode hides every stock subframe.
 ns.DISPLAY_MODE = { }

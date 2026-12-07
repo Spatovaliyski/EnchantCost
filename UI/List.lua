@@ -2,6 +2,7 @@ local _, ns = ...
 
 local LIST_WIDTH = 220
 local ROW_HEIGHT = 21
+local SUB_ROW_HEIGHT = 18 -- plain text rows under an open category
 
 local VIEWS = {
   { key = "categories", label = "Categories" },
@@ -119,16 +120,45 @@ local function CreateViewDropdown(parent)
 end
 
 ---------------------------------------------------------------------------
--- Rows: Blizzard AH navigation buttons (same atlases and offsets as the
--- AH category list), stretched to our list width.
+-- Rows: categories use Blizzard AH navigation buttons (same atlases and
+-- offsets as the AH category list), stretched to our list width. The
+-- enchants inside an open category are a plain text list below it.
 ---------------------------------------------------------------------------
 local useNavButtons -- decided once the AH is loaded
+local useRowAtlases -- AH result-row highlight atlases, for sub-items
+local variableHeights -- false if the scroll view only supports one row height
+
+local function RowHeight(style)
+  if style == "sub" and variableHeights then return SUB_ROW_HEIGHT end
+  return ROW_HEIGHT
+end
 
 local function Place(tex, left, right, height)
   tex:ClearAllPoints()
   tex:SetPoint("TOPLEFT", left, 0)
   tex:SetPoint("TOPRIGHT", right, 0)
   tex:SetHeight(height)
+end
+
+-- Sub-items are a plain text list: no button art, only a row highlight on
+-- hover and when selected (the AH's own result-row atlases when present).
+local function StyleSubRow(row)
+  local height = RowHeight("sub")
+  row.NormalTexture:Hide()
+  if useRowAtlases then
+    row.HighlightTexture:SetAtlas("auctionhouse-ui-row-highlight", false)
+    row.SelectedTexture:SetAtlas("auctionhouse-ui-row-select", false)
+    row.HighlightTexture:SetVertexColor(1, 1, 1, 1)
+  else
+    row.HighlightTexture:SetTexture("Interface\\Buttons\\UI-Listbox-Highlight2")
+    row.SelectedTexture:SetTexture("Interface\\QuestFrame\\UI-QuestLogTitleHighlight")
+    row.HighlightTexture:SetVertexColor(1, 1, 1, 0.25)
+  end
+  row.HighlightTexture:SetBlendMode("ADD")
+  Place(row.HighlightTexture, 8, 0, height)
+  Place(row.SelectedTexture, 8, 0, height)
+  row.Text:SetFontObject(GameFontHighlightSmall)
+  row.Text:SetPoint("LEFT", 20, 0)
 end
 
 local function StyleRow(row, style)
@@ -141,24 +171,18 @@ local function StyleRow(row, style)
   end
   if style == "category" then
     row.NormalTexture:SetAtlas("auctionhouse-nav-button", false)
+    row.NormalTexture:Show()
     Place(row.NormalTexture, -2, 2, 32)
     row.SelectedTexture:SetAtlas("auctionhouse-nav-button-select", false)
     Place(row.SelectedTexture, 0, 0, ROW_HEIGHT)
     row.HighlightTexture:SetAtlas("auctionhouse-nav-button-highlight", false)
+    row.HighlightTexture:SetVertexColor(1, 1, 1, 1)
+    row.HighlightTexture:SetBlendMode("BLEND")
     Place(row.HighlightTexture, 0, 0, ROW_HEIGHT)
     row.Text:SetFontObject(GameFontNormalSmall)
     row.Text:SetPoint("LEFT", 12, 0)
   else
-    -- Sub-items: indented 5px less than Blizzard's list, with the text
-    -- kept where it was so it gets more padding inside the button.
-    row.NormalTexture:SetAtlas("auctionhouse-nav-button-secondary", false)
-    Place(row.NormalTexture, -4, 2, 32)
-    row.SelectedTexture:SetAtlas("auctionhouse-nav-button-secondary-select", false)
-    Place(row.SelectedTexture, 5, 0, ROW_HEIGHT)
-    row.HighlightTexture:SetAtlas("auctionhouse-nav-button-secondary-highlight", false)
-    Place(row.HighlightTexture, 5, 0, ROW_HEIGHT)
-    row.Text:SetFontObject(GameFontHighlightSmall)
-    row.Text:SetPoint("LEFT", 18, 0)
+    StyleSubRow(row)
   end
 end
 
@@ -224,6 +248,7 @@ local function InitRow(row, data)
   -- next row. Draw each row above the one before it (as Blizzard's list
   -- does), otherwise recycled rows can end up under that shadow.
   row:SetFrameLevel(row:GetParent():GetFrameLevel() + data.index)
+  row:SetHeight(RowHeight(data.style))
   StyleRow(row, data.style)
   row.Text:SetText(data.text)
   if data.kind == "slot" then
@@ -237,7 +262,8 @@ end
 -- Panel
 ---------------------------------------------------------------------------
 function ns.CreatePanel()
-  useNavButtons = HasAtlas("auctionhouse-nav-button") and HasAtlas("auctionhouse-nav-button-secondary")
+  useNavButtons = HasAtlas("auctionhouse-nav-button")
+  useRowAtlases = HasAtlas("auctionhouse-ui-row-highlight") and HasAtlas("auctionhouse-ui-row-select")
 
   local panel = CreateFrame("Frame", "EnchantCostFrame", AuctionHouseFrame)
   ns.panel = panel
@@ -278,7 +304,14 @@ function ns.CreatePanel()
   scrollBar:SetPoint("BOTTOMLEFT", scrollBox, "BOTTOMRIGHT", 6, 4)
 
   local view = CreateScrollBoxListLinearView()
-  view:SetElementExtent(ROW_HEIGHT)
+  variableHeights = view.SetElementExtentCalculator ~= nil
+  if variableHeights then
+    view:SetElementExtentCalculator(function(_, data)
+      return RowHeight(data.style)
+    end)
+  else
+    view:SetElementExtent(ROW_HEIGHT)
+  end
   view:SetElementInitializer("Button", InitRow)
   view:SetPadding(0, 0, 3, 0, 0)
   ScrollUtil.InitScrollBoxListWithScrollBar(scrollBox, scrollBar, view)
