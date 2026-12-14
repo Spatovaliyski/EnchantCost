@@ -11,7 +11,7 @@ On Forever, getting an enchant usually means buying the mats yourself and sendin
 - **Recipe data from the Forever client**, including the reagent changes Forever made to vanilla enchants.
 - **Live material prices**: each material is priced against current listings, with the cost per item and the total cost of the enchant.
 - **Exact-quantity buying**: each material has a **Buy xN** button for exactly the amount you're missing, and a confirmation shows the quantity and price before anything is bought.
-- **Bag-aware**: mats already in your bags are subtracted from what you need to buy.
+- **Bag-aware**: mats already in your bags are subtracted from what you need to buy. You can still buy a material you already have enough of; the confirmation warns you first and its button reads **Buy anyway**.
 - **Search and categories**: browse by slot (Weapon, 2H Weapon, Bracer, Boots, Chest, Cloak, Gloves, Shield, Off-Hand, Necklace) or switch to a full list. Search works in both views.
 - **Native look**: uses Blizzard's own Auction House textures and templates.
 
@@ -36,6 +36,8 @@ Copy the `EnchantCost` folder into `World of Warcraft\_forever_\Interface\AddOns
 ## Adding enchants
 
 Enchant data lives in `Data/Enchants.lua`, one line per enchant. New Forever recipes can be added by hand in the same format, or by appending their spell IDs to `Tools/ids.txt` and rerunning `Tools/gen_enchants.js`.
+
+Download the client tables for a specific Forever build (`&build=<version>` on the wago.tools URLs, see the header of `Tools/gen_enchants.js`). Without the build, wago.tools can serve stale reagent counts. After regenerating, check a changed recipe against its in-game tooltip.
 
 To find recipes that aren't in the addon yet, also download the `SkillLineAbility` and `TradeSkillCategory` tables (see the header of `Tools/gen_enchants.js`). The script then lists every Forever enchanting recipe missing from `ids.txt`, and `--add` appends them before generating:
 

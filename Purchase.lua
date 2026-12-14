@@ -29,9 +29,11 @@ function Purchase:StartTimer()
   end)
 end
 
-function Purchase:Start(itemID, qty)
+-- inBags: set when the bags already hold enough; the confirmation then warns
+-- and its accept button reads "Buy anyway".
+function Purchase:Start(itemID, qty, inBags)
   if self.pending or qty <= 0 then return end
-  self.pending = { itemID = itemID, qty = qty, state = "starting" }
+  self.pending = { itemID = itemID, qty = qty, inBags = inBags, state = "starting" }
   ns.Scanner.paused = true
   ns.SetStatus(("Buying %s..."):format(Label(self.pending)))
   self:StartTimer()
@@ -68,6 +70,13 @@ function Purchase:OnPriceUpdated(unitPrice, totalPrice)
   if self.timer then self.timer:Cancel() self.timer = nil end
   StaticPopup_Hide(POPUP)
   local text = ("Buy %s for %s?\n(%s each)"):format(Label(p), ns.Money(totalPrice), ns.Money(unitPrice))
+  if p.inBags then
+    text = ("You already have %d %s in your bags.\n\n%s"):format(
+      p.inBags, ns.ColoredItemName(p.itemID), text)
+    StaticPopupDialogs[POPUP].button1 = "Buy anyway"
+  else
+    StaticPopupDialogs[POPUP].button1 = ACCEPT
+  end
   StaticPopup_Show(POPUP, text)
   ns.SetStatus(("Confirm: %s for %s"):format(Label(p), ns.Money(totalPrice)))
 end

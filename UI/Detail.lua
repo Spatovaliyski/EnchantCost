@@ -70,8 +70,8 @@ local function CreateRow(parent, index)
   row.BuyButton:SetPoint("RIGHT", 0, 0)
   row.BuyButton:SetText(BUY or "Buy")
   row.BuyButton:SetScript("OnClick", function()
-    if row.itemID and row.toBuy and row.toBuy > 0 then
-      ns.Purchase:Start(row.itemID, row.toBuy)
+    if row.itemID and row.buyQty and row.buyQty > 0 then
+      ns.Purchase:Start(row.itemID, row.buyQty, row.inBags)
     end
   end)
   row.BuyButton:SetMotionScriptsWhileDisabled(true)
@@ -224,8 +224,11 @@ function ns.RefreshDetail()
       EnsureItemLoaded(itemID)
       local have = ns.BagCount(itemID)
       local toBuy = math.max(0, need - have)
-      row.itemID, row.toBuy = itemID, toBuy
-      row.BuyButton:SetText(toBuy > 0 and ("%s x%d"):format(BUY or "Buy", toBuy) or (BUY or "Buy"))
+      -- Already covered by bags: the button still buys a full set, with a warning.
+      local buyQty = toBuy > 0 and toBuy or need
+      row.itemID, row.buyQty = itemID, buyQty
+      row.inBags = toBuy == 0 and have or nil
+      row.BuyButton:SetText(("%s x%d"):format(BUY or "Buy", buyQty))
 
       row.Icon:SetTexture(ns.ItemIcon(itemID))
       row.Name:SetText(ns.ColoredItemName(itemID))
@@ -252,7 +255,14 @@ function ns.RefreshDetail()
 
       if toBuy == 0 then
         row.Cost:SetText(Green("In bags"))
-        SetBuyButton(row.BuyButton, false, "You already have enough in your bags.")
+        if fullCost and fullOk then
+          SetBuyButton(row.BuyButton, not busy,
+            ("You already have %d in your bags.\nBuy %d more anyway for about %s"):format(have, need, ns.Money(fullCost)))
+        else
+          SetBuyButton(row.BuyButton, false, ("You already have %d in your bags.\n%s"):format(have,
+            state == "notcommodity" and "This item is not sold as a commodity; search for it in the Buy tab."
+            or (fullCost and "Not enough of this item on the Auction House." or "No price data yet.")))
+        end
       elseif not buyCost then
         toBuyComplete = false
         row.Cost:SetText(StateText(state))

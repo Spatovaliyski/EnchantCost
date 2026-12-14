@@ -32,7 +32,7 @@ ns.ENCHANTS = {
   { spellID = 7786, name = "Enchant Weapon - Minor Beastslayer", slot = "Weapon", reagents = { {10940, 2}, {10939, 1} } }, -- 2x Strange Dust, 1x Greater Magic Essence
   { spellID = 7788, name = "Enchant Weapon - Minor Striking", slot = "Weapon", reagents = { {10940, 1}, {10938, 1}, {10978, 1} } }, -- 1x Strange Dust, 1x Lesser Magic Essence, 1x Small Glimmering Shard
   { spellID = 1248760, name = "Enchant Weapon - Recovery", slot = "Weapon", reagents = { {11083, 6}, {11084, 4}, {11082, 6}, {249391, 4}, {2775, 4} } }, -- 6x Soul Dust, 4x Large Glimmering Shard, 6x Greater Astral Essence, 4x Pyrite, 4x Silver Ore
-  { spellID = 1248805, name = "Enchant Weapon - Revelation", slot = "Weapon", reagents = { {11083, 8}, {11084, 6}, {11082, 2}, {249409, 4}, {249410, 4} } }, -- 8x Soul Dust, 6x Large Glimmering Shard, 2x Greater Astral Essence, 4x Cerulean Dye, 4x Sulfuric Acid
+  { spellID = 1248805, name = "Enchant Weapon - Revelation", slot = "Weapon", reagents = { {11083, 8}, {11084, 6}, {11082, 2}, {249409, 2}, {249410, 4} } }, -- 8x Soul Dust, 6x Large Glimmering Shard, 2x Greater Astral Essence, 2x Cerulean Dye, 4x Sulfuric Acid
   { spellID = 22749, name = "Enchant Weapon - Spell Power", slot = "Weapon", reagents = { {14344, 4}, {16203, 12}, {7078, 4}, {7080, 4}, {7082, 4}, {13926, 2} } }, -- 4x Large Brilliant Shard, 12x Greater Eternal Essence, 4x Essence of Fire, 4x Essence of Water, 4x Essence of Air, 2x Golden Pearl
   { spellID = 23799, name = "Enchant Weapon - Strength", slot = "Weapon", reagents = { {14344, 6}, {16203, 6}, {16204, 4}, {7076, 2} } }, -- 6x Large Brilliant Shard, 6x Greater Eternal Essence, 4x Illusion Dust, 2x Essence of Earth
   { spellID = 13693, name = "Enchant Weapon - Striking", slot = "Weapon", reagents = { {11135, 1}, {11139, 1} } }, -- 1x Greater Mystic Essence, 1x Large Glowing Shard
@@ -50,7 +50,7 @@ ns.ENCHANTS = {
   { spellID = 20036, name = "Enchant 2H Weapon - Major Intellect", slot = "2H Weapon", reagents = { {16203, 12}, {14344, 2} } }, -- 12x Greater Eternal Essence, 2x Large Brilliant Shard
   { spellID = 20035, name = "Enchant 2H Weapon - Major Spirit", slot = "2H Weapon", reagents = { {16203, 12}, {14344, 2} } }, -- 12x Greater Eternal Essence, 2x Large Brilliant Shard
   { spellID = 1248636, name = "Enchant 2H Weapon - Mighty Healing Power", slot = "2H Weapon", reagents = { {248819, 4}, {16203, 6}, {249726, 4}, {249274, 4}, {20725, 4}, {248820, 4} } }, -- 4x Fel Crystal, 6x Greater Eternal Essence, 4x Azerothium Bar, 4x Stranglevine, 4x Nexus Crystal, 4x Torbernite
-  { spellID = 1248607, name = "Enchant 2H Weapon - Mighty Spell Power", slot = "2H Weapon", reagents = { {248819, 4}, {16203, 6}, {7076, 4}, {12808, 4}, {20725, 4}, {248820, 2} } }, -- 4x Fel Crystal, 6x Greater Eternal Essence, 4x Essence of Earth, 4x Essence of Undeath, 4x Nexus Crystal, 2x Torbernite
+  { spellID = 1248607, name = "Enchant 2H Weapon - Mighty Spell Power", slot = "2H Weapon", reagents = { {248819, 2}, {16203, 6}, {7076, 4}, {12808, 4}, {20725, 2}, {248820, 2} } }, -- 2x Fel Crystal, 6x Greater Eternal Essence, 4x Essence of Earth, 4x Essence of Undeath, 2x Nexus Crystal, 2x Torbernite
   { spellID = 7745, name = "Enchant 2H Weapon - Minor Impact", slot = "2H Weapon", reagents = { {10940, 1}, {10978, 1} } }, -- 1x Strange Dust, 1x Small Glimmering Shard
   { spellID = 1219580, name = "Enchant 2H Weapon - Spellblasting", slot = "2H Weapon", reagents = { {20725, 3}, {16204, 24}, {12938, 1}, {8831, 6} } }, -- 3x Nexus Crystal, 24x Illusion Dust, 1x Blood of Heroes, 6x Purple Lotus
   { spellID = 1248668, name = "Enchant 2H Weapon - Strength", slot = "2H Weapon", reagents = { {14344, 8}, {16203, 10}, {16204, 8}, {12363, 4} } }, -- 8x Large Brilliant Shard, 10x Greater Eternal Essence, 8x Illusion Dust, 4x Arcane Crystal
@@ -144,7 +144,7 @@ ns.ENCHANTS = {
   { spellID = 13841, name = "Enchant Gloves - Advanced Mining", slot = "Gloves", reagents = { {11137, 2}, {6037, 1} } }, -- 2x Vision Dust, 1x Truesilver Bar
   { spellID = 1248528, name = "Enchant Gloves - Advanced Skinning", slot = "Gloves", reagents = { {11176, 2}, {15407, 1} } }, -- 2x Dream Dust, 1x Cured Rugged Hide
   { spellID = 13815, name = "Enchant Gloves - Agility", slot = "Gloves", reagents = { {11137, 1} } }, -- 1x Vision Dust
-  { spellID = 1213626, name = "Enchant Gloves - Arcane Power", slot = "Gloves", reagents = { {20725, 2}, {14344, 5}, {12753, 2} } }, -- 2x Nexus Crystal, 5x Large Brilliant Shard, 2x Skin of Shadow
+  { spellID = 1213626, name = "Enchant Gloves - Arcane Power", slot = "Gloves", reagents = { {20725, 2}, {14344, 5}, {12753, 1} } }, -- 2x Nexus Crystal, 5x Large Brilliant Shard, 1x Skin of Shadow
   { spellID = 25078, name = "Enchant Gloves - Fire Power", slot = "Gloves", reagents = { {20725, 2}, {14344, 10}, {7078, 4} } }, -- 2x Nexus Crystal, 10x Large Brilliant Shard, 4x Essence of Fire
   { spellID = 13620, name = "Enchant Gloves - Fishing", slot = "Gloves", reagents = { {11083, 1}, {6370, 1} } }, -- 1x Soul Dust, 1x Blackmouth Oil
   { spellID = 25074, name = "Enchant Gloves - Frost Power", slot = "Gloves", reagents = { {20725, 3}, {14344, 10}, {7080, 4} } }, -- 3x Nexus Crystal, 10x Large Brilliant Shard, 4x Essence of Water
@@ -152,7 +152,7 @@ ns.ENCHANTS = {
   { spellID = 20013, name = "Enchant Gloves - Greater Strength", slot = "Gloves", reagents = { {16203, 4}, {16204, 4} } }, -- 4x Greater Eternal Essence, 4x Illusion Dust
   { spellID = 25079, name = "Enchant Gloves - Healing Power", slot = "Gloves", reagents = { {20725, 3}, {14344, 8}, {12811, 1} } }, -- 3x Nexus Crystal, 8x Large Brilliant Shard, 1x Righteous Orb
   { spellID = 13617, name = "Enchant Gloves - Herbalism", slot = "Gloves", reagents = { {11083, 1}, {3356, 1} } }, -- 1x Soul Dust, 1x Kingsblood
-  { spellID = 1213622, name = "Enchant Gloves - Holy Power", slot = "Gloves", reagents = { {20725, 2}, {14344, 5}, {13180, 5}, {12735, 2} } }, -- 2x Nexus Crystal, 5x Large Brilliant Shard, 5x Stratholme Holy Water, 2x Frayed Abomination Stitching
+  { spellID = 1213622, name = "Enchant Gloves - Holy Power", slot = "Gloves", reagents = { {20725, 2}, {14344, 5}, {13180, 2}, {12735, 1} } }, -- 2x Nexus Crystal, 5x Large Brilliant Shard, 2x Stratholme Holy Water, 1x Frayed Abomination Stitching
   { spellID = 1294054, name = "Enchant Gloves - Lotus Claw", slot = "Gloves", reagents = { {248822, 1}, {14343, 2}, {16204, 12}, {16202, 4} } }, -- 1x Death Lotus, 2x Small Brilliant Shard, 12x Illusion Dust, 4x Lesser Eternal Essence
   { spellID = 13612, name = "Enchant Gloves - Mining", slot = "Gloves", reagents = { {11083, 1}, {2772, 1} } }, -- 1x Soul Dust, 1x Iron Ore
   { spellID = 13948, name = "Enchant Gloves - Minor Haste", slot = "Gloves", reagents = { {11178, 1}, {8153, 1} } }, -- 1x Large Radiant Shard, 1x Wildvine
@@ -162,7 +162,7 @@ ns.ENCHANTS = {
   { spellID = 13698, name = "Enchant Gloves - Skinning", slot = "Gloves", reagents = { {11137, 1}, {7392, 1} } }, -- 1x Vision Dust, 1x Green Whelp Scale
   { spellID = 13887, name = "Enchant Gloves - Strength", slot = "Gloves", reagents = { {11174, 1}, {11137, 2} } }, -- 1x Lesser Nether Essence, 2x Vision Dust
   { spellID = 25080, name = "Enchant Gloves - Superior Agility", slot = "Gloves", reagents = { {20725, 3}, {14344, 8}, {7082, 4} } }, -- 3x Nexus Crystal, 8x Large Brilliant Shard, 4x Essence of Air
-  { spellID = 1248640, name = "Enchant Gloves - Superior Strength", slot = "Gloves", reagents = { {20725, 4}, {16203, 8}, {7076, 4} } }, -- 4x Nexus Crystal, 8x Greater Eternal Essence, 4x Essence of Earth
+  { spellID = 1248640, name = "Enchant Gloves - Superior Strength", slot = "Gloves", reagents = { {20725, 4}, {16203, 8}, {7076, 2} } }, -- 4x Nexus Crystal, 8x Greater Eternal Essence, 2x Essence of Earth
   { spellID = 25072, name = "Enchant Gloves - Threat", slot = "Gloves", reagents = { {20725, 4}, {14344, 6}, {18512, 8} } }, -- 4x Nexus Crystal, 6x Large Brilliant Shard, 8x Larval Acid
   { spellID = 1220623, name = "Enchant Shield - Critical Strike", slot = "Shield", reagents = { {14344, 5}, {16204, 15}, {12938, 1} } }, -- 5x Large Brilliant Shard, 15x Illusion Dust, 1x Blood of Heroes
   { spellID = 1219581, name = "Enchant Shield - Excellent Stamina", slot = "Shield", reagents = { {14344, 6}, {16204, 18}, {7076, 2} } }, -- 6x Large Brilliant Shard, 18x Illusion Dust, 2x Essence of Earth
@@ -180,9 +180,9 @@ ns.ENCHANTS = {
   { spellID = 1219578, name = "Enchant Off-Hand - Excellent Spirit", slot = "Off-Hand", reagents = { {20725, 2}, {16204, 18}, {7080, 2} } }, -- 2x Nexus Crystal, 18x Illusion Dust, 2x Essence of Water
   { spellID = 1219577, name = "Enchant Off-Hand - Superior Intellect", slot = "Off-Hand", reagents = { {20725, 2}, {16204, 18}, {7082, 2} } }, -- 2x Nexus Crystal, 18x Illusion Dust, 2x Essence of Air
   { spellID = 1219579, name = "Enchant Off-Hand - Wisdom", slot = "Off-Hand", reagents = { {14344, 6}, {16204, 18}, {7082, 1}, {7080, 1} } }, -- 6x Large Brilliant Shard, 18x Illusion Dust, 1x Essence of Air, 1x Essence of Water
-  { spellID = 1249059, name = "Enchant Necklace - Agility", slot = "Necklace", reagents = { {11175, 2}, {11178, 8}, {11176, 6}, {249410, 4}, {249430, 4} } }, -- 2x Greater Nether Essence, 8x Large Radiant Shard, 6x Dream Dust, 4x Sulfuric Acid, 4x Magenta Dye
-  { spellID = 1249060, name = "Enchant Necklace - Deflection", slot = "Necklace", reagents = { {11175, 8}, {11178, 2}, {11176, 2}, {249409, 4}, {249430, 4} } }, -- 8x Greater Nether Essence, 2x Large Radiant Shard, 2x Dream Dust, 4x Cerulean Dye, 4x Magenta Dye
-  { spellID = 1249058, name = "Enchant Necklace - Healing Power", slot = "Necklace", reagents = { {11175, 3}, {11178, 5}, {11176, 4}, {249391, 4}, {249424, 4} } }, -- 3x Greater Nether Essence, 5x Large Radiant Shard, 4x Dream Dust, 4x Pyrite, 4x Rosecap
-  { spellID = 1249057, name = "Enchant Necklace - Spell Power", slot = "Necklace", reagents = { {11175, 5}, {11178, 3}, {11176, 8}, {249409, 4}, {249430, 4} } }, -- 5x Greater Nether Essence, 3x Large Radiant Shard, 8x Dream Dust, 4x Cerulean Dye, 4x Magenta Dye
-  { spellID = 1249019, name = "Enchant Necklace - Strength", slot = "Necklace", reagents = { {11175, 4}, {11178, 4}, {11176, 10}, {249410, 4}, {249425, 4} } }, -- 4x Greater Nether Essence, 4x Large Radiant Shard, 10x Dream Dust, 4x Sulfuric Acid, 4x Bauxite
+  { spellID = 1249059, name = "Enchant Necklace - Agility", slot = "Necklace", reagents = { {11175, 2}, {11178, 2}, {11176, 6}, {249410, 4}, {249430, 2} } }, -- 2x Greater Nether Essence, 2x Large Radiant Shard, 6x Dream Dust, 4x Sulfuric Acid, 2x Magenta Dye
+  { spellID = 1249060, name = "Enchant Necklace - Deflection", slot = "Necklace", reagents = { {11175, 8}, {11178, 2}, {11176, 2}, {249409, 2}, {249430, 2} } }, -- 8x Greater Nether Essence, 2x Large Radiant Shard, 2x Dream Dust, 2x Cerulean Dye, 2x Magenta Dye
+  { spellID = 1249058, name = "Enchant Necklace - Healing Power", slot = "Necklace", reagents = { {11175, 3}, {11178, 2}, {11176, 4}, {249391, 4}, {249424, 4} } }, -- 3x Greater Nether Essence, 2x Large Radiant Shard, 4x Dream Dust, 4x Pyrite, 4x Rosecap
+  { spellID = 1249057, name = "Enchant Necklace - Spell Power", slot = "Necklace", reagents = { {11175, 5}, {11178, 2}, {11176, 8}, {249409, 2}, {249430, 2} } }, -- 5x Greater Nether Essence, 2x Large Radiant Shard, 8x Dream Dust, 2x Cerulean Dye, 2x Magenta Dye
+  { spellID = 1249019, name = "Enchant Necklace - Strength", slot = "Necklace", reagents = { {11175, 4}, {11178, 2}, {11176, 10}, {249410, 4}, {249425, 4} } }, -- 4x Greater Nether Essence, 2x Large Radiant Shard, 10x Dream Dust, 4x Sulfuric Acid, 4x Bauxite
 }

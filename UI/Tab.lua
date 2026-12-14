@@ -77,6 +77,19 @@ local function PlaceAfterOtherTabs(tab)
   end
 end
 
+-- Auctionator's tabs (Shopping, Selling, ...) come from LibAHTab, which hides
+-- its frames on SetDisplayMode only when the mode is a non-empty list. Our mode
+-- is an empty table, so hide and deselect them ourselves.
+local function HideLibAHTabs()
+  local lib = LibStub and LibStub("LibAHTab-1-0", true)
+  local state = lib and lib.internalState
+  if not state then return end
+  for _, t in ipairs(state.Tabs) do
+    if t.frameRef then t.frameRef:Hide() end
+    PanelTemplates_DeselectTab(t)
+  end
+end
+
 function ns.CreateTab()
   local frame = AuctionHouseFrame
   local tabs = frame.Tabs
@@ -130,6 +143,7 @@ function ns.CreateTab()
         end
         PanelTemplates_SelectTab(tab)
       end
+      HideLibAHTabs()
       if self.SetTitle then self:SetTitle(ns.TITLE) end
       ns.panel:Show()
     else

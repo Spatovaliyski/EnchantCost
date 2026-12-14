@@ -1,12 +1,15 @@
 // Regenerates Data/Enchants.lua from WoW Forever client tables (wago.tools DB2 CSV exports).
 //
-// 1. Put these files in one folder (<dataDir>):
-//      sr_wowf.csv  https://wago.tools/db2/SpellReagents/csv?product=wowf
+// 1. Put these files in one folder (<dataDir>). Always add &build=<version> to the wowf URLs, using the
+//    newest wowf version from https://wago.tools/api/builds (or the client's _forever_ entry in
+//    World of Warcraft\.build.info). Without it wago.tools can serve stale reagent data that doesn't
+//    match the game.
+//      sr_wowf.csv  https://wago.tools/db2/SpellReagents/csv?product=wowf&build=<version>
 //      sr.csv       https://wago.tools/db2/SpellReagents/csv?product=wow_classic_era  (only used to report changes)
-//      sn_f.csv     https://wago.tools/db2/SpellName/csv?product=wowf
-//      item_f.csv   https://wago.tools/db2/ItemSparse/csv?product=wowf
-//      sla_f.csv    https://wago.tools/db2/SkillLineAbility/csv?product=wowf    (optional, finds missing enchants)
-//      tsc_f.csv    https://wago.tools/db2/TradeSkillCategory/csv?product=wowf  (optional, finds missing enchants)
+//      sn_f.csv     https://wago.tools/db2/SpellName/csv?product=wowf&build=<version>
+//      item_f.csv   https://wago.tools/db2/ItemSparse/csv?product=wowf&build=<version>
+//      sla_f.csv    https://wago.tools/db2/SkillLineAbility/csv?product=wowf&build=<version>    (optional, finds missing enchants)
+//      tsc_f.csv    https://wago.tools/db2/TradeSkillCategory/csv?product=wowf&build=<version>  (optional, finds missing enchants)
 // 2. node gen_enchants.js <dataDir> ../Data/Enchants.lua [--add]
 //
 // Enchants are built from Tools/ids.txt, one per line: "<spellID>|<any note>".
